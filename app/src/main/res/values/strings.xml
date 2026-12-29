@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ColorKit</string>
+    <string name="module_description">ColorKit：控制中心、侧滑手势、大文件夹修复、文件保存长名与搜狗快贴同步。</string>
+    <string name="back_label">"‹  %1$s"</string>
+    <string name="back_description">返回 %1$s 首页</string>
+    <string name="module_offline">请在管理器中启用 %1$s，关闭并重新打开应用。</string>
+    <string name="module_reopen">请关闭 %1$s 并重新打开，核对设置后再试。</string>
+    <string name="sync_offline">未连接 LSPosed，请先启用 %1$s 并重新打开。</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

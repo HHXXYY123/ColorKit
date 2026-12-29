@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <permission android:name="com.colorkit.module.permission.APPLY" android:protectionLevel="signature" />
+    <uses-permission android:name="com.colorkit.module.permission.APPLY" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <queries>
+        <package android:name="com.sohu.inputmethod.sogou" />
+        <package android:name="com.coloros.filemanager" />
+        <package android:name="com.android.launcher" />
+    </queries>
+    <application android:theme="@style/AppTheme" android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:description="@string/module_description" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name="local.kwikpaste.sogou.MainActivity" android:exported="false" />
+        <activity android:name=".HomeActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

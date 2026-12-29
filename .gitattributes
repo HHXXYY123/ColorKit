@@ -1,0 +1,11 @@
+# Preserve upstream legal documents byte-for-byte, including original line endings
+# and whitespace; do not report original license formatting as source lint errors.
+licenses/** -text -whitespace
+LICENSE -text
+THIRD_PARTY_NOTICES.md -text
+legal/** -text -whitespace
+app/src/main/assets/legal/** -text -whitespace
+*.jar binary
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf

@@ -1,0 +1,12 @@
+ColorKit 设置界面使用以下开源组件（Apache License 2.0）：
+
+COUI 2.3.0 — compose-coui-ui contributors, suqi8
+https://github.com/suqi8/coui/tree/v2.3.0
+Miuix 和 miuix-glass 0.9.5-rc07 — compose-miuix-ui contributors
+https://github.com/compose-miuix-ui/miuix/tree/v0.9.5-rc07
+AndroidX Compose、Material 3 1.5.0、Activity — The Android Open Source Project
+https://developer.android.com/jetpack/androidx
+Kotlin 2.5.0 — JetBrains s.r.o. and Kotlin contributors
+https://github.com/JetBrains/kotlin
+
+COUI 与澎湃 OS 4 风格来自社区实现，非手机厂商官方应用。其他组件许可见 APK 中 META-INF 和 assets/legal 目录。
